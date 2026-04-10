@@ -1,10 +1,17 @@
 export default function FeaturesItem({ text }) {
   return (
     <div className="flex items-center gap-3">
-      <div className="w-6 h-6 flex items-center justify-center rounded-full bg-neon text-black text-xs font-bold">
+
+      {/* ✔ TICK */}
+      <div className="w-5 h-5 rounded-full bg-[#d9ff00] flex items-center justify-center text-black text-xs font-bold">
         ✓
       </div>
-      <p className="text-gray-300 text-sm">{text}</p>
+
+      {/* 📝 TEXT */}
+      <p className="text-[#e5e7eb] text-sm md:text-base">
+        {text}
+      </p>
+
     </div>
   );
 }
